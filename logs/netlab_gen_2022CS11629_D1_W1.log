@@ -1,0 +1,319 @@
+[2026-08-17 09:00:28] netlab_gen roll=2022CS11629 day=1 window=1
+[2026-08-17 09:00:28] SEED_TAG=66B645D5
+[2026-08-17 09:00:29] platform=Windows-10-10.0.26200-SP0
+[2026-08-17 09:00:29] server=168.144.154.92
+
+[2026-08-17 09:00:29] server = 168.144.154.92
+[2026-08-17 09:00:29] === fixed measurements ===
+[2026-08-17 09:00:29] -- interface configuration --
+[2026-08-17 09:00:29] $ ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : TheXAsus
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9 for OpenVPN Connect
+   Physical Address. . . . . . . . . : 00-FF-E4-48-59-AC
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter OpenVPN Connect DCO Adapter:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : OpenVPN Data Channel Offload
+   Physical Address. . . . . . . . . : 
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 10-51-07-65-63-EC
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 12-51-07-65-63-EB
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : iitd.ac.in
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6 AX201 160MHz
+   Physical Address. . . . . . . . . : 10-51-07-65-63-EB
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2001:df4:e000:3fd2:6cba:8438:cb2b:4e52(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2001:df4:e000:3fd2:4d79:ea93:6cc8:bbad(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::fe48:f153:99e8:ecbf%17(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.184.13.134(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.224.0
+   Lease Obtained. . . . . . . . . . : 16 August 2026 19:47:35
+   Lease Expires . . . . . . . . . . : 17 August 2026 11:50:44
+   Default Gateway . . . . . . . . . : fe80::255:242:1%17
+                                       10.184.0.1
+   DHCP Server . . . . . . . . . . . : 10.7.172.208
+   DHCPv6 IAID . . . . . . . . . . . : 135287047
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2D-08-D0-84-10-51-07-65-63-EB
+   DNS Servers . . . . . . . . . . . : 10.7.172.202
+                                       10.10.1.4
+                                       10.10.1.5
+                                       10.10.2.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 10-51-07-65-63-EF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+[2026-08-17 09:00:29] -- routing table --
+[2026-08-17 09:00:29] $ route print
+===========================================================================
+Interface List
+ 20...00 ff e4 48 59 ac ......TAP-Windows Adapter V9 for OpenVPN Connect
+  9...........................OpenVPN Data Channel Offload
+ 19...10 51 07 65 63 ec ......Microsoft Wi-Fi Direct Virtual Adapter
+ 15...12 51 07 65 63 eb ......Microsoft Wi-Fi Direct Virtual Adapter #2
+ 17...10 51 07 65 63 eb ......Intel(R) Wi-Fi 6 AX201 160MHz
+  4...10 51 07 65 63 ef ......Bluetooth Device (Personal Area Network)
+  1...........................Software Loopback Interface 1
+===========================================================================
+
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+          0.0.0.0          0.0.0.0       10.184.0.1    10.184.13.134     45
+       10.184.0.0    255.255.224.0         On-link     10.184.13.134    301
+    10.184.13.134  255.255.255.255         On-link     10.184.13.134    301
+    10.184.31.255  255.255.255.255         On-link     10.184.13.134    301
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link     10.184.13.134    301
+  255.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+  255.255.255.255  255.255.255.255         On-link     10.184.13.134    301
+===========================================================================
+Persistent Routes:
+  None
+
+IPv6 Route Table
+===========================================================================
+Active Routes:
+ If Metric Network Destination      Gateway
+ 17    301 ::/0                     fe80::255:242:1
+  1    331 ::1/128                  On-link
+ 17    301 2001:df4:e000:3fd2::/64  On-link
+ 17    301 2001:df4:e000:3fd2:4d79:ea93:6cc8:bbad/128
+                                    On-link
+ 17    301 2001:df4:e000:3fd2:6cba:8438:cb2b:4e52/128
+                                    On-link
+ 17    301 fe80::/64                On-link
+ 17    301 fe80::fe48:f153:99e8:ecbf/128
+                                    On-link
+  1    331 ff00::/8                 On-link
+ 17    301 ff00::/8                 On-link
+===========================================================================
+Persistent Routes:
+  None
+
+[2026-08-17 09:00:29] -- ping T2 www.iitd.ac.in --
+[2026-08-17 09:00:29] $ ping -n 20 www.iitd.ac.in
+
+Pinging www.iitd.ac.in [2001:df4:e000:29::212] with 32 bytes of data:
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=4ms 
+Reply from 2001:df4:e000:29::212: time=25ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=4ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=48ms 
+Reply from 2001:df4:e000:29::212: time=4ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=1ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+Reply from 2001:df4:e000:29::212: time=4ms 
+Reply from 2001:df4:e000:29::212: time=59ms 
+Reply from 2001:df4:e000:29::212: time=3ms 
+
+Ping statistics for 2001:df4:e000:29::212:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 59ms, Average = 9ms
+
+[2026-08-17 09:00:48] -- ping T3 8.8.8.8 --
+[2026-08-17 09:00:48] $ ping -n 20 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=59ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=55ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=58ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=63ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=56ms TTL=112
+Reply from 8.8.8.8: bytes=32 time=57ms TTL=112
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 55ms, Maximum = 63ms, Average = 57ms
+
+[2026-08-17 09:01:07] -- ping T4 www.iitb.ac.in --
+[2026-08-17 09:01:07] $ ping -n 20 www.iitb.ac.in
+[2026-08-17 09:02:37] !! timed out after 90s
+
+[2026-08-17 09:02:37] -- ping T5 www.mit.edu --
+[2026-08-17 09:02:37] $ ping -n 20 www.mit.edu
+
+Pinging e9566.dscb.akamaiedge.net [2600:1413:b000:798::255e] with 32 bytes of data:
+Reply from 2600:1413:b000:798::255e: time=77ms 
+Reply from 2600:1413:b000:798::255e: time=119ms 
+Reply from 2600:1413:b000:798::255e: time=74ms 
+Reply from 2600:1413:b000:798::255e: time=73ms 
+Reply from 2600:1413:b000:798::255e: time=73ms 
+Reply from 2600:1413:b000:798::255e: time=75ms 
+Reply from 2600:1413:b000:798::255e: time=73ms 
+Reply from 2600:1413:b000:798::255e: time=74ms 
+Reply from 2600:1413:b000:798::255e: time=75ms 
+Reply from 2600:1413:b000:798::255e: time=74ms 
+Reply from 2600:1413:b000:798::255e: time=74ms 
+Reply from 2600:1413:b000:798::255e: time=76ms 
+Reply from 2600:1413:b000:798::255e: time=74ms 
+Reply from 2600:1413:b000:798::255e: time=74ms 
+Reply from 2600:1413:b000:798::255e: time=73ms 
+Reply from 2600:1413:b000:798::255e: time=76ms 
+Reply from 2600:1413:b000:798::255e: time=72ms 
+Reply from 2600:1413:b000:798::255e: time=80ms 
+Reply from 2600:1413:b000:798::255e: time=77ms 
+Reply from 2600:1413:b000:798::255e: time=75ms 
+
+Ping statistics for 2600:1413:b000:798::255e:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 72ms, Maximum = 119ms, Average = 76ms
+
+[2026-08-17 09:02:56] -- traceroute T2 www.iitd.ac.in --
+[2026-08-17 09:02:56] $ tracert -d -h 20 www.iitd.ac.in
+
+Tracing route to www.iitd.ac.in [2001:df4:e000:29::212]
+over a maximum of 20 hops:
+
+  1    16 ms     4 ms     3 ms  2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf 
+  2     3 ms     2 ms     2 ms  2001:df4:e000:26::23 
+  3     4 ms     5 ms     2 ms  2001:df4:e000:29::212 
+
+Trace complete.
+
+[2026-08-17 09:02:58] -- traceroute T3 8.8.8.8 --
+[2026-08-17 09:02:58] $ tracert -d -h 20 8.8.8.8
+
+Tracing route to 8.8.8.8 over a maximum of 20 hops
+
+  1     2 ms     3 ms     1 ms  10.184.0.13 
+  2     3 ms     2 ms     2 ms  10.255.109.100 
+  3     3 ms     1 ms     1 ms  10.255.107.3 
+  4     4 ms     2 ms     2 ms  10.119.233.65 
+  5    57 ms    57 ms    56 ms  10.1.207.69 
+  6    57 ms    55 ms    57 ms  10.1.200.137 
+  7    54 ms    55 ms    55 ms  10.255.238.122 
+  8    57 ms    55 ms    55 ms  10.152.7.214 
+  9    60 ms    56 ms    56 ms  142.250.172.80 
+ 10    58 ms    56 ms    56 ms  74.125.37.7 
+ 11    58 ms    56 ms    59 ms  142.251.69.43 
+ 12    59 ms    56 ms    57 ms  8.8.8.8 
+
+Trace complete.
+
+[2026-08-17 09:03:11] -- traceroute T4 www.iitb.ac.in --
+[2026-08-17 09:03:11] $ tracert -d -h 20 www.iitb.ac.in
+
+Tracing route to www.iitb.ac.in [103.21.124.133]
+over a maximum of 20 hops:
+
+  1     2 ms     2 ms     2 ms  10.184.0.13 
+  2     4 ms     2 ms     2 ms  10.255.109.100 
+  3     5 ms     2 ms     2 ms  10.255.107.3 
+  4     5 ms     4 ms     2 ms  10.119.233.65 
+  5     7 ms     6 ms     6 ms  10.1.207.69 
+  6     6 ms     4 ms     4 ms  10.1.207.122 
+  7     6 ms     4 ms     4 ms  10.120.123.118 
+  8    59 ms    56 ms    56 ms  10.1.207.121 
+  9    63 ms    57 ms    56 ms  10.1.200.137 
+ 10    62 ms    60 ms    61 ms  10.255.237.94 
+ 11    62 ms    59 ms    59 ms  10.119.249.49 
+ 12    61 ms    60 ms    59 ms  10.119.249.50 
+ 13    61 ms    64 ms    60 ms  10.10.10.1 
+ 14     *        *        *     Request timed out.
+ 15     *        *        *     Request timed out.
+ 16     *        *        *     Request timed out.
+ 17     *        *        *     Request timed out.
+ 18     *        *        *     Request timed out.
+ 19     *        *        *     Request timed out.
+ 20     *        *        *     Request timed out.
+
+Trace complete.
+
+[2026-08-17 09:04:48] -- traceroute T5 www.mit.edu --
+[2026-08-17 09:04:48] $ tracert -d -h 20 www.mit.edu
+
+Tracing route to e9566.dscb.akamaiedge.net [2600:1413:b000:798::255e]
+over a maximum of 20 hops:
+
+  1     6 ms    21 ms     5 ms  2001:df4:e000:3fd2:361b:2dff:fe9e:6fbf 
+  2     4 ms     3 ms     3 ms  fe80::b60c:25ff:fee0:4011 
+  3    17 ms    34 ms    55 ms  2405:8a00:a:2::c6 
+  4    54 ms     4 ms     5 ms  2405:8a00:a:2::c5 
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7    11 ms     7 ms     7 ms  2404:a800:1a00:209::2c9 
+  8     *        *        *     Request timed out.
+  9    87 ms    85 ms    83 ms  2600:1488:4100::35 
+ 10     *        *        *     Request timed out.
+ 11    86 ms    85 ms    86 ms  2600:1413:d000:204::1 
+ 12    73 ms    74 ms    74 ms  2600:1413:d000:61a::1 
+ 13    72 ms    72 ms    72 ms  2600:1413:b000:798::255e 
+
+Trace complete.
+
+[2026-08-17 09:05:45] === generated traffic ===
+[2026-08-17 09:09:18] === done ===
