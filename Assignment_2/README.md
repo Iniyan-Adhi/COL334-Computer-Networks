@@ -18,8 +18,7 @@ server design, and systems-level debugging.
   in for the TCP mechanics.
 - **Concurrent server design** — handling 10+ simultaneous client
   connections (mixed read/write traders and read-only market-data
-  subscribers) via `<concurrency approach — threads / select() / poll() /
-  kqueue()>`, with reasoning about the tradeoffs of that choice.
+  subscribers) via kqueue(), with reasoning about the tradeoffs of that choice.
 - **Application-level protocol design & message framing** — a newline-
   delimited text protocol layered over a raw TCP byte stream, correctly
   handling partial reads, coalesced messages, and messages split across
@@ -55,7 +54,7 @@ server design, and systems-level debugging.
 
 ## Tools
 
-`<language — C / C++ / Python socket module>` · POSIX sockets ·
+`language - C++` · POSIX sockets ·
 `select()`/`poll()`/`kqueue()` · `tcpdump` · `sockstat` · `netstat` ·
 `procstat` · `ktrace` · FreeBSD 14.4 (VM)
 
